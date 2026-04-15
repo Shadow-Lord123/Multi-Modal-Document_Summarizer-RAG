@@ -1,0 +1,36 @@
+python-dotenv
+
+# OpenAI / tokens
+openai
+tiktoken
+
+# LangChain
+langchain
+langchain-core
+langchain-openai
+langchain-community
+langchain-huggingface
+langchain-text-splitters
+langchain-groq
+
+# Vector stores
+faiss-cpu
+chromadb
+sentence-transformers
+
+# Document processing
+pypdf
+python-docx
+unstructured
+
+# Utilities
+numpy
+pandas
+matplotlib
+scikit-learn
+
+# Jupyter
+jupyter
+ipykernel
+
+
